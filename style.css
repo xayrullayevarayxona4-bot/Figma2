@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Display:ital,wght@0,100..900;1,100..900&family=Prosto+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    max-width: 1440px;
+}
+
+.nav,
+.container {
+    max-width: 1110px;
+}
+
+.navbar {
+    margin: 60px 0px 0px 165px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+.headers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.text h1 {
+    width: 650px;
+    height: 190px;
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: -2%;
+    margin: 154px 21px 27px 165px;
+}
+
+.text p {
+    font-family: SF Pro Display;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    margin: 27px 14px 60px 156px;
+    width: 657px;
+    height: 72px;
+    opacity: 1;
+
+}
+
+.text button {
+    width: 181px;
+    height: 60px;
+    border-radius: 8px;
+    background: #0F0F54;
+    color: white;
+    padding: 18px 40px 18px 40px;
+    border-radius: 8px;
+    margin: 78px 516px 144px 205px;
+}
+
+.sec_1 {
+
+    background: url(/imgs/loyha1.png), #00000900;
+    border-radius: 20px;
+    width: 1110px;
+    height: 496px;
+    justify-content: center;
+    display: flex;
+    margin: 168px 165px 160px 165px;
+}
+
+.sec_1 img {
+    display: flex;
+    align-self: center;
+    width: 70px;
+    height: 70px;
+}
+
+
+
+.sec_2 {
+    margin: 168px 165px 160px 165px;
+    background: #0F0F54;
+    width: 1110px;
+    height: 480px;
+    margin-top: 370px;
+    display: flex;
+    border-radius: 20px;
+}
+
+.img2 img {
+    width: 495px;
+    height: 773px;
+    margin-top: -206px;
+}
+
+.text2 {
+    color: white;
+}
+
+.text2 h2 {
+    margin-top: 126px;
+    margin: 126px 198px 30px 52px;
+    width: 310px;
+    height: 60px;
+    font-family: SF Pro Display;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+
+.text2 p {
+    font-family: SF Pro Display;
+    font-weight: 500;
+    margin-left: 32px;
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    width: 540px;
+    height: 138px;
+}
+
+
+.sec_3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 271px;
+
+}
+
+.img3 img {
+
+    width: 600px;
+    height: 571px;
+}
+
+.text3 {
+    width: 576px;
+    height: 261px;
+}
+
+.text3 h2 {
+    width: 576px;
+    height: 60px;
+    font-family: SF Pro Display;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+
+.text3 p {
+    font-family: SF Pro Display;
+    font-weight: 500;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 34px;
+    letter-spacing: 0%;
+    width: 540px;
+    height: 171px;
+
+}
+
+
+
+.sec_4 {
+    margin: 168px 165px 160px 165px;
+    background: #F9E0C7;
+    width: 1110px;
+    height: 480px;
+    margin-top: 370px;
+    display: flex;
+    border-radius: 20px;
+}
+
+.img4 img {
+    width: 495px;
+    height: 773px;
+    margin-top: -206px;
+}
+
+
+
+.text4 h2 {
+    margin-top: 126px;
+    margin: 126px 198px 30px 52px;
+    width: 310px;
+    height: 60px;
+    font-family: SF Pro Display;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+
+.text4 p {
+    font-family: SF Pro Display;
+    font-weight: 500;
+    margin-left: 32px;
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    width: 540px;
+    height: 138px;
+}
+
+
+.sec_5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 168px 165px 160px 165px;
+    background: #F8F8F8;
+    width: 1110px;
+    height: 480px;
+    border-radius: 20px;
+    gap: 30px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background: white;
+
+}
+
+.footer{
+    width: 100%;
+    background: #f3f3f3;
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 80px;
+    border-top: 1px solid #ddd;
+}
+
+.footer-box{
+    flex: 1;
+}
+
+.logo{
+    width: 140px;
+    margin-bottom: 50px;
+}
+
+.copyright{
+    color: gray;
+    font-size: 18px;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.links a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.phone i{
+    font-size: 28px;
+}
+
+.phone p{
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.phone h3{
+    font-size: 32px;
+}
+
+.socials{
+    display: flex;
+    gap: 25px;
+}
+
+.socials i{
+    font-size: 28px;
+    cursor: pointer;
+}
